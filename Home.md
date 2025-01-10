@@ -1,1 +1,3 @@
-Welcome to the refactor-web14-betting-duck wiki!
+## 배팅 덕 위키
+
+- [[우리팀의 목표]]
