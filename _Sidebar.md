@@ -23,5 +23,7 @@
 - [vite vs webpack](https://sunub.vercel.app/post/code/difference-webpack-between-vite)
 
 ## 🔫 𝐓𝐫𝐨𝐮𝐛𝐥𝐞𝐬𝐡𝐨𝐨𝐭𝐢𝐧𝐠
+- [현재 정산 방식의 문제점과 해결 방안 분석](정산-방식-분석)
+- [베팅 대기창에만 들어가도 바로 베팅 참여 되는 게 맞나?](베팅-대기창-문제)
 - [세션 스토리지에 userInfo 값 저장하던 것의 문제점과 해결 방안](session-storage)
 - [로컬에서 서버로 요청 시, 캐시 처리로 인한 응답 이상 해결](wrongcache-local-to-server)
