@@ -24,6 +24,7 @@
 - [TCP와 UDP](https://stop0ho.github.io/jyo-devlog/docs/interview/TCP%EC%99%80%20UDP)
 - [RESTful API에 대한 고민](https://stop0ho.github.io/jyo-devlog/docs/interview/REST%EC%99%80%20RESTful)
 - [useEffect 제대로 사용해서 서버 개발자의 정신 건강 지키는 방법](https://jyostudy.tistory.com/206)
+- [libuv의 이벤트 루프를 파헤쳐보자 (1) - libuv와 이벤트 루프 실행 흐름](https://dcloud.tistory.com/337)
 
 ## 🔫 𝐓𝐫𝐨𝐮𝐛𝐥𝐞𝐬𝐡𝐨𝐨𝐭𝐢𝐧𝐠
 - [베팅 대기창에만 들어가도 바로 베팅 참여 되는 게 맞나?](베팅-대기창-문제)
