@@ -45,4 +45,4 @@
 
 ## 🔫 𝐓𝐫𝐨𝐮𝐛𝐥𝐞𝐬𝐡𝐨𝐨𝐭𝐢𝐧𝐠
 - [세션 스토리지에 userInfo 값 저장하던 것의 문제점과 해결 방안](session-storage)
-- [로컬에서 서버로 요청시 캐시 처리로 인한 응답 이상 현상](wrongcache-local-to-server)
+- [로컬에서 서버로 요청 시, 캐시 처리로 인한 응답 이상 해결](wrongcache-local-to-server)
