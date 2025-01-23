@@ -21,4 +21,4 @@
 
 
 ## 🔫 𝐓𝐫𝐨𝐮𝐛𝐥𝐞𝐬𝐡𝐨𝐨𝐭𝐢𝐧𝐠
-- [[지호] 세션 스토리지에 userInfo 값 저장하던 것의 문제점](session-storage)
+- [세션 스토리지에 userInfo 값 저장하던 것의 문제점과 해결 방안](session-storage)
